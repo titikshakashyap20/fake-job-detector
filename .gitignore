@@ -1,0 +1,11 @@
+/venv/
+/backend/saved_model_bert/*.bin
+/backend/saved_model_bert/*.pt
+/backend/saved_model_bert/*.pth
+/backend/saved_model_bert/*.safetensors
+/backend/saved_model_bert/optimizer*
+/backend/saved_model_bert/rng*
+*.pyc
+__pycache__/
+node_modules/
+.env
